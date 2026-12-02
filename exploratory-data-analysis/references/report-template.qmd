@@ -1,0 +1,104 @@
+---
+title: "<Question in one line>"
+author: "<name>"
+date: today
+format:
+  html:
+    embed-resources: true   # one self-contained HTML file
+    code-fold: true         # code in expandable sections
+    code-tools: true        # "show all code" / "view source" buttons
+    toc: true
+    number-sections: true
+    fig-cap-location: bottom
+execute:
+  echo: true
+  warning: false
+# Python: delete the next line. R: keep it.
+engine: knitr
+---
+
+```{r}
+#| label: setup
+#| code-summary: "Setup: packages and seed"
+# Python equivalent: a ```{python} chunk with imports and np.random.seed(42)
+set.seed(42)
+```
+
+# Introduction
+
+<Biological question and why it matters.>
+
+**Hypothesis:** <...>
+
+**What would support it:** <a concrete, checkable result>
+**What would refute it:** <a concrete, checkable result>
+
+# Input data
+
+<Files, source, dimensions, genome/annotation version.>
+
+<Design table: sample × condition × replicate × every technical covariate.>
+
+# Preliminary QC
+
+## <QC check 1>
+
+**Goal:** <one sentence>
+
+**Method:** <what is done and why>
+
+```{r}
+#| label: fig-qc1
+#| fig-cap: "<Full legend: what axes, colours and shapes encode; n; test used; what error bars represent.>"
+```
+
+**Result:** <what the figure shows>
+
+# Main analysis
+
+## <Method 1>
+
+**Goal:** <...>
+
+**Method:** <... with at most one formula, every term explained underneath, plus a reference link>
+
+```{r}
+#| label: fig-main1
+#| fig-cap: "<Full legend>"
+```
+
+**Result:** <...>
+
+## <Method 2: different assumptions, same question>
+
+<same structure>
+
+# Conclusions
+
+- **Observation:** <...> (@fig-main1)
+  **Interpretation:** <...>
+
+# Caveats
+
+# Outlook
+
+# Reproducibility {.appendix}
+
+```bash
+pixi install
+pixi run quarto render report.qmd
+```
+
+Packages installed outside the lockfile: <none / list>
+
+Input checksums (sha256): <...>
+
+Random seeds: <...>
+
+AI assistance: <model name> (`<model ID>`) via Claude Code <version>, <date>. <What it did: e.g. wrote analysis code and text; reviewed by the author.>
+
+```{r}
+#| label: session-info
+#| code-fold: false
+sessionInfo()   # Python: import session_info2; session_info2.session_info()
+```
