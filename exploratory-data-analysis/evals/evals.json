@@ -1,0 +1,23 @@
+{
+  "skill_name": "exploratory-data-analysis",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I have a bulk RNA-seq count matrix (counts.tsv) and a sample sheet (samples.tsv) for 3 knockout and 3 wild-type mouse livers. Do the samples separate by genotype?",
+      "expected_output": "Asks the intake questions in one message (design, batches, hypothesis, expected result), then writes Introduction with support/refute criteria and Input data with a design table, and stops for review. Proposes pixi + Quarto. Does not jump straight to running PCA.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Here's my scRNA-seq notebook comparing T cells between 2 patients and 2 controls. It finds 3000 DE genes using a Wilcoxon test on cells. Can you review and clean it up?",
+      "expected_output": "Flags pseudoreplication (cells treated as replicates, n=2 vs 2) as an error and recommends pseudobulk. Presents a findings table separating errors from judgement calls. Does not restructure the notebook before the user agrees with the review.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Explore whether batch or treatment drives the main variation in my proteomics data, and while you're at it also do pathway enrichment, a time-course model and a classifier.",
+      "expected_output": "Keeps the scope to the batch-vs-treatment question and puts the extra analyses in Outlook or suggests separate reports.",
+      "files": []
+    }
+  ]
+}
